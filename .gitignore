@@ -1,0 +1,59 @@
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Private configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*credentials*
+*secrets*
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.bak
+
+# Local settings
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Credential exports and connection configuration
+*.pem
+*.key
+*.p12
+*.pfx
+*.jsonl
+.env.local
+.env.production
+# Legacy backups and generated review archives
+*_Review.zip
+*_backup.py
+
+# Troubleshooting logs may reveal private file paths or details
+error_reports/
+
+# Local AI-generated outputs may contain unreviewed claims; generate afresh
+local_ai_business_summary.md
+ai_validation_result.txt
+
+# Local diagnostics test traces
+*.trace

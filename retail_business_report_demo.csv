@@ -1,0 +1,19 @@
+﻿Metric,Value
+Total Products,3200
+Products In Stock,2830
+Products Out of Stock,370
+Products Low Stock,574
+Products With Completed Orders,3085
+Products Without Completed Orders,115
+Products With Completed Orders (%),96.41
+Total Orders,18000
+Completed Orders,14749
+Refunded Orders,1055
+Cancelled Orders,1454
+Pending Orders,742
+Gross Paid Sales (USD),1780745.52
+Refund Amount (USD),117493.0
+Net Sales (USD),1663252.52
+Units Sold Net of Refunds,25480
+Refund Rate (% of Paid Orders),6.68
+Stock Availability (% of Products),88.44

@@ -1,0 +1,5 @@
+# Tested with Python 3.12; no paid AI API, old book scraper or Google credentials needed
+streamlit>=1.50,<2.0
+plotly>=6.0,<8.0
+pandas>=2.0,<4.0
+requests>=2.31,<3.0
