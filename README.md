@@ -1,144 +1,338 @@
+
 # Smart Business Retail Automation, AI Reporting & Diagnostics
 
-**Python Automation | Data Quality | 3,200 Products | 18,000 Orders | Synthetic Sales & Refunds | Local Ollama AI | Tool-Using Agent | Streamlit**
+**Python Automation | Data Quality | 3,200 Products | 18,000 Orders | Synthetic Sales & Refunds | Local Ollama AI | Hybrid AI Agent | Streamlit Dashboard**
 
-> **Important — fully fictional data.** Every product, order, amount, refund, region and SKU in this repository was generated using a fixed random seed for a portfolio demonstration. **No real sales, customers, profit, or business performance is represented.** Do not use the artificial KPIs as evidence of actual demand.
+> **Important:** All retail data in this project is fictional and synthetically generated. No real customer transactions, sales, profits, or company financial records are represented.
+
+---
+
+## Project Overview
+
+Smart Business Retail Automation is an end-to-end Python portfolio project demonstrating automated data workflows, business analytics, local AI reporting, intelligent tool routing, and error diagnostics.
+
+The system processes a synthetic retail dataset containing:
+
+- **3,200 Products**
+- **18,000 Orders**
+- Sales and Refund Transactions
+- Inventory and Stock Information
+- Regional and Category Performance Data
+
+The project combines Python automation, data validation, business reporting, a Streamlit dashboard, and locally running AI technology.
+
+---
+
+## Watch Project Demo
+
+### Smart Business Automation — Video Walkthrough
+
+[Watch the Portfolio Demo Video](demo/Smart_Business_Automation_Portfolio_Demo.mp4)
+
+**Video duration:** Approximately 1 minute 42 seconds.
+
+The video is an edited, captioned walkthrough demonstrating:
+
+- Retail Business Analytics
+- Automated Data Processing
+- Interactive Dashboard
+- AI-Assisted Reporting
+- Hybrid AI Agent
+- Error Detection and Troubleshooting
+
+> The video uses portfolio previews and demonstration materials. It is not a live recording of a production application.
 
 ---
 
 ## Dashboard Preview
 
-A professional retail business analytics portfolio showcasing automated data workflows, sales analysis, inventory monitoring, local AI reporting, and intelligent agents.
+Explore the Smart Business Analytics dashboard through the following portfolio visualizations.
 
 ### 01 — Executive Overview
 
 ![Executive Overview](screenshots/01_Executive_Overview.png)
 
-Overview of synthetic retail KPIs, including 3,200 products, 18,000 orders, sales, refunds, stock availability, monthly performance and order status.
+Executive-level analytics showing:
+
+- 3,200 Products
+- 18,000 Orders
+- Net Sales
+- Refund Amount
+- Available and Out-of-Stock Products
+- Monthly Sales Trends
+- Order Status Distribution
 
 ### 02 — Orders & Sales
 
 ![Orders and Sales](screenshots/02_Orders_and_Sales.png)
 
-Sales performance, completed and refunded orders, revenue analysis, product comparisons, and business performance visualizations.
+Analyze simulated business performance through order statistics, sales comparisons, revenue trends, refunds, and category-level insights.
 
 ### 03 — Products & Stock
 
 ![Products and Stock](screenshots/03_Products_and_Stock.png)
 
-Product inventory monitoring, stock availability, low-stock alerts, category analysis and inventory insights.
+Explore product inventory with stock monitoring, category analysis, product availability, and low-stock alerts.
 
 ### 04 — AI Insights & Agent
 
 ![AI Insights and Agent](screenshots/04_AI_Insights_and_Agent.png)
 
-Local AI-assisted business reporting, report validation, hybrid AI agent tool execution, and troubleshooting support.
+AI-assisted reporting, numerical validation, hybrid agent execution, and troubleshooting support.
 
-> **Portfolio visualization notice:** These images are presentation previews based on fictional synthetic retail data. They are not evidence of real business operations or screenshots of a hosted production application.
+> **Portfolio preview notice:** These visualizations are based on fictional synthetic data. Some images are presentation previews rather than direct application screenshots.
 
 ---
 
-## What this project does
+## Key Features
 
-One **unified retail dataset** powers every active stage: data generation, cleaning, quality checks, business metrics, local AI analysis, AI report validation, an approved-tool Hybrid AI Agent, a Streamlit dashboard, and automatic troubleshooting TXT files.
+### 1. Automated Retail Data Generation
 
-- **3,200 simulated products**, including SKU, category, unit price, snapshot stock quantity, reorder level, and supplier alias.
-- **18,000 simulated single-product orders**, including date, status (Completed / Refunded / Cancelled / Pending), channel, region, quantity, gross paid, full refunds, and net sales.
-- Verified **Retail Business Report** with 18 metrics, plus category-level sales CSV.
-- **AI Business Report** generated locally using Ollama `qwen3:0.6b`; business facts are calculated by Python, while AI prose **requires human review**.
-- **Rule-based AI Validation** verifies all 18 numbers in the verified-metrics section against the underlying CSV rows and flags selected risky AI claims. It does not check every factual statement in AI prose.
-- **Hybrid AI Agent** with `show_metrics`, `sales_summary`, `stock_alerts`, `generate_report`, and `validate_report` tools. Recognized commands use rules; ambiguous requests use local Ollama for suggestions and always require user confirmation before tool execution.
-- Streamlit Dashboard with **Executive Overview**, **Orders & Sales**, **Products & Stock**, **AI Insights & Agent**, filters, charts, exportable tables, and a full-workflow button.
-- `diagnostics.py` creates local troubleshooting reports for captured workflow and agent failures, including a privacy-conscious summary that can be copied to ChatGPT.
+- Generate 3,200 fictional products.
+- Generate 18,000 fictional orders.
+- Create synthetic sales and refund transactions.
+- Include product categories, prices, stock levels, and regional information.
+- Reproduce demonstration datasets using a fixed random seed.
 
-## System workflow
+### 2. Automated Data Cleaning
 
-```text
-generate_retail_demo.py
-    |
-    v
-retail_products_demo.csv + retail_orders_demo.csv
-    |
-    v
-retail_cleaner.py
-    |
-    v
-retail_quality.py
-    |
-    v
-retail_report.py
-    |
-    v
-local_ai_report.py [Ollama]
-    |
-    v
-validate_ai_report.py
-    |
-    v
-dashboard.py [Streamlit]
+- Normalize retail records.
+- Standardize data fields.
+- Validate product and order information.
+- Prepare datasets for business analytics.
 
-AIagent.py
-    |
-    +-- Approved Retail Analysis Tools
+### 3. Business Analytics & Reporting
 
-diagnostics.py
-    |
-    +-- error_reports/latest_error_report.txt
-```
+Generate business metrics including:
 
-`main.py --mode demo` performs **data generation + cleaning + quality + analytics**.
+- Total Products
+- Total Orders
+- Completed Orders
+- Refunded Orders
+- Cancelled Orders
+- Pending Orders
+- Gross Paid Sales
+- Refund Amount
+- Net Sales
+- Refund Rate
+- Stock Availability
+- Out-of-Stock Products
+- Category-Level Sales
 
-`run_full_workflow.py --mode demo` additionally generates an Ollama AI report and validates it.
+The project generates a business report with 18 verified numerical metrics.
+
+### 4. Local AI Business Reporting
+
+Uses **Ollama with Qwen3:0.6b** to generate AI-assisted business analysis.
+
+AI reports can summarize calculated metrics and suggest potential business considerations.
+
+All AI-generated narrative recommendations require human review.
+
+### 5. Hybrid AI Agent
+
+The project includes an approved-tool Hybrid AI Agent that can perform supported retail analysis tasks.
+
+Available tools include:
+
+- `show_metrics`
+- `sales_summary`
+- `stock_alerts`
+- `generate_report`
+- `validate_report`
+
+Recognized instructions are routed using predefined rules.
+
+Ambiguous instructions may use local AI suggestions and require confirmation before tool execution.
+
+### 6. Interactive Streamlit Dashboard
+
+Includes four dashboard sections:
+
+1. Executive Overview
+2. Orders & Sales
+3. Products & Stock
+4. AI Insights & Agent
+
+Dashboard functionality includes interactive filters, KPI cards, Plotly charts, data tables, downloadable results, and an automation control panel.
+
+### 7. Automated Error Diagnostics
+
+The project includes a troubleshooting system using `diagnostics.py`.
+
+When supported workflow or agent failures occur, the system generates local text reports containing:
+
+- Failed workflow step
+- Error type and message
+- Relevant technical details
+- Possible causes
+- Suggested troubleshooting steps
+- ChatGPT-ready error summary
+
+Error reports are saved locally and are not automatically sent to external AI services.
+
+---
 
 ## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Python | Workflow automation and business logic |
-| Pandas | Data cleaning, analysis and reporting |
-| Streamlit | Interactive business analytics dashboard |
-| Plotly | Business data visualization |
-| Ollama | Local AI model execution |
-| Qwen3:0.6b | AI-assisted analysis and agent routing |
-| CSV | Demo datasets and business reports |
-| GitHub | Source code and portfolio documentation |
+| Python | Automation and workflow execution |
+| Pandas | Data processing and business analytics |
+| Streamlit | Interactive dashboard |
+| Plotly | Data visualization |
+| Ollama | Local AI runtime |
+| Qwen3:0.6b | AI reporting and agent assistance |
+| CSV | Data storage and reporting |
+| GitHub | Portfolio hosting and version control |
 
-## Local requirements
+---
 
-- Windows, macOS, or Linux with **Python 3.12+** (tested with Python 3.12 syntax).
-- Local Ollama and its `qwen3:0.6b` model for AI report generation and optional intent fallback.
-- Internet is needed only to obtain/install dependencies and the Ollama model initially; **synthetic retail data generation itself works offline**.
-- No credit card, cloud key, Google Sheets connection, or paid AI API is needed.
+## System Architecture
 
-## Quick start — Dashboard preview, no Ollama needed
+```text
+Synthetic Retail Data Generator
+             |
+             v
+3,200 Products + 18,000 Orders
+             |
+             v
+      Data Cleaning
+             |
+             v
+     Data Quality Check
+             |
+             v
+     Business Analytics
+             |
+             v
+       Business Report
+             |
+             v
+    Local Ollama AI Report
+             |
+             v
+     AI Report Validation
+             |
+             v
+   Interactive Dashboard
 
-Install dependencies:
+   Hybrid AI Agent
+          |
+          v
+   Approved Retail Tools
+
+   Error Diagnostics
+          |
+          v
+   Troubleshooting TXT Reports
+```
+
+---
+
+## Project Structure
+
+```text
+SmartBusinessPortfolio/
+|
+|-- dashboard.py
+|-- main.py
+|-- run_full_workflow.py
+|-- generate_retail_demo.py
+|-- retail_cleaner.py
+|-- retail_quality.py
+|-- retail_report.py
+|-- retail_analytics.py
+|
+|-- local_ai_report.py
+|-- validate_ai_report.py
+|-- AIagent.py
+|-- diagnostics.py
+|
+|-- retail_products_demo.csv
+|-- retail_orders_demo.csv
+|-- retail_business_report_demo.csv
+|-- retail_category_sales_demo.csv
+|
+|-- test_retail_demo.py
+|-- requirements.txt
+|-- README.md
+|-- .gitignore
+|
+|-- ERROR_REPORTS_GUIDE.md
+|-- RETAIL_DEMO_GUIDE.md
+|
+|-- screenshots/
+|   |-- 01_Executive_Overview.png
+|   |-- 02_Orders_and_Sales.png
+|   |-- 03_Products_and_Stock.png
+|   |-- 04_AI_Insights_and_Agent.png
+|
+|-- demo/
+    |-- README.md
+    |-- Smart_Business_Automation_Portfolio_Demo.mp4
+```
+
+Some report and log files are created automatically when the workflow runs.
+
+---
+
+## Installation
+
+### Requirements
+
+- Python 3.12 or newer
+- Streamlit and required Python packages
+- Ollama for local AI features
+- Qwen3:0.6b model for AI reporting
+
+No paid AI API or cloud subscription is required.
+
+### Step 1 — Clone the Repository
+
+```bash
+git clone https://github.com/sujat-dev/smart-business-automation-ai-reporting.git
+```
+
+Open the project directory:
+
+```bash
+cd smart-business-automation-ai-reporting
+```
+
+### Step 2 — Install Dependencies
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-Test the synthetic retail dataset:
+### Step 3 — Test the Retail Dataset
 
 ```bash
 python test_retail_demo.py
 ```
 
-Launch the dashboard:
+### Step 4 — Launch the Dashboard
 
 ```bash
-python -m streamlit run dashboard.py --server.address 127.0.0.1
+python -m streamlit run dashboard.py
 ```
 
-Open:
+Open the local dashboard:
 
-**http://localhost:8501**
+http://localhost:8501
 
-The bundled, pre-generated synthetic CSVs make the dashboard viewable immediately, even without local AI.
+The included synthetic CSV files allow the dashboard preview to run without Ollama.
 
-## Run entire automation with local AI
+---
 
-First install Ollama from [ollama.com](https://ollama.com/) and download the model:
+## Run Full Automation with Local AI
+
+Install Ollama:
+
+https://ollama.com/
+
+Download the local AI model:
 
 ```bash
 ollama pull qwen3:0.6b
@@ -150,125 +344,207 @@ Test the model:
 ollama run qwen3:0.6b "Reply with OK"
 ```
 
-Run the complete business automation:
+Run the complete automated workflow:
 
 ```bash
 python run_full_workflow.py --mode demo
 ```
 
+The workflow performs:
+
+1. Synthetic Retail Data Generation
+2. Data Cleaning
+3. Data Quality Validation
+4. Business KPI Reporting
+5. Local AI Report Generation
+6. AI Report Validation
+7. Output File Verification
+
 Launch the dashboard:
 
 ```bash
-python -m streamlit run dashboard.py --server.address 127.0.0.1
+python -m streamlit run dashboard.py
 ```
 
-You may also use **Run Full Retail + AI Automation** in the dashboard sidebar.
+You can also use the **Run Full Retail + AI Automation** button in the dashboard sidebar.
 
-This recalculates all **retail** data and reports; it **does not** run any legacy book-scraping script.
+---
 
-Run only the data pipeline without Ollama:
+## Run Without Ollama
+
+To run the core data automation without AI reporting:
 
 ```bash
 python main.py --mode demo
 ```
 
-Re-generate exactly the same simulated dataset whenever needed:
+To regenerate the synthetic dataset:
 
 ```bash
 python generate_retail_demo.py
 ```
 
-## Sample accounting definitions
+The retail data generator works locally without a paid AI API.
 
-- **Gross paid sales** = paid amounts on Completed or Refunded orders; Cancelled and Pending orders have zero gross paid.
-- **Refund amount** = full payment returned for each simulated Refunded order.
-- **Net sales** = gross paid sales − refund amount.
-- **Refund rate** = number of Refunded orders ÷ number of paid orders (Completed + Refunded).
-- **Stock availability** = catalog products whose current snapshot stock is above zero ÷ total catalog products.
-- **Products with completed orders** = distinct products in at least one Completed order. **Not** the proportion of inventory units historically sold.
-- The project does **not** claim profit, gross margin, actual customer demand, or causes of business performance.
+---
 
-## Hybrid Agent examples
+## Hybrid AI Agent Examples
 
-In the **AI Insights & Agent** tab (or run `python AIagent.py`):
+Launch the agent:
+
+```bash
+python AIagent.py
+```
+
+Example instructions:
 
 ```text
 Show my business metrics
+
 Show sales and refunds
+
 Check out of stock
+
 Generate an AI business report
+
 Validate my AI report
 ```
 
-Only these approved tools can run.
+The agent uses approved Python tools for supported operations.
 
-Ambiguous natural-language commands use local model suggestions **followed by confirmation**.
+It does not execute arbitrary shell commands based on user instructions.
 
-The displayed confidence from the model is not a calibrated confidence score.
+---
 
-## Automatic Error Reports
+## Business Metric Definitions
 
-When captured workflow/agent errors occur, files appear in the local `error_reports/` folder:
+### Gross Paid Sales
 
-- `latest_error_report.txt` — most recent reported failure, likely causes, suggested checks, and a ready-to-share summary.
-- `error_YYYYMMDD_*.txt` — history of previous reported failures.
+Amounts paid for Completed or Refunded orders.
 
-Try a safe simulation:
+### Refund Amount
+
+Payments returned for simulated Refunded orders.
+
+### Net Sales
+
+Gross Paid Sales minus Refund Amount.
+
+### Refund Rate
+
+Refunded Orders divided by Paid Orders.
+
+### Stock Availability
+
+Products with a positive current stock quantity divided by Total Products.
+
+These calculations describe synthetic retail scenarios, not real-world company performance.
+
+---
+
+## AI Report Validation
+
+The validation module checks 18 labeled numerical metrics against calculated source data.
+
+It can also flag selected potentially unsupported AI-generated claims.
+
+**Important:** Passing numerical validation does not mean every sentence in an AI-generated report is correct.
+
+Human review is required before business use.
+
+---
+
+## Automatic Error Reporting
+
+If a supported workflow failure occurs, the diagnostics module can create:
+
+```text
+error_reports/
+|
+|-- latest_error_report.txt
+|-- error_YYYYMMDD_*.txt
+```
+
+The report includes the failed step, technical error, possible explanations, suggested fixes, and a ChatGPT-ready troubleshooting summary.
+
+Test the diagnostic system:
 
 ```bash
 python diagnostics.py --demo
 ```
 
-See [ERROR_REPORTS_GUIDE.md](ERROR_REPORTS_GUIDE.md).
+See [Error Reports Guide](ERROR_REPORTS_GUIDE.md).
 
-These are **best-effort diagnostic hints**, not automatic code repair; some crashes may not be recorded.
+The diagnostic system provides troubleshooting assistance but does not automatically repair source code.
 
-Reports are **not uploaded anywhere**.
+---
 
-Inspect the report and remove any private information before sharing.
+## Demo Dataset Disclaimer
 
-## Public GitHub portfolio notes
+This repository uses completely fictional retail data.
 
-- Sample CSVs are synthetic and contain no personal identifying customer fields.
-- `.gitignore` prevents committed logs, caches, and error reports for new files; still inspect tracked files before upload.
-- An API key or private Google Sheets receiver is **not** required.
-- The **legacy Google Sheets Connected Mode is intentionally not supported for this new retail schema**. `--mode connected` exits with an explicit message rather than silently uploading incorrect data.
-- GitHub hosts the code; it does not automatically host a public live Streamlit server.
-- Run locally or deploy later to an appropriate hosting provider with security controls.
-- Portfolio images should clearly label data as synthetic.
+The included orders, products, sales, refunds, regions, and business metrics do not represent an actual business.
+
+The project is intended to demonstrate automation, data engineering support, dashboard development, and AI-assisted reporting workflows.
+
+No confidential customer records are included in the synthetic sample datasets.
+
+---
+
+## GitHub Portfolio Information
+
+The GitHub repository provides:
+
+- Python Source Code
+- Sample Retail Dataset
+- Automation Workflow
+- Local AI Agent
+- Interactive Dashboard Code
+- Dashboard Portfolio Images
+- Demonstration Video
+- Technical Documentation
+- Troubleshooting System
+
+**Note:** GitHub hosts the source code and files, not a permanently running Streamlit application.
+
+Users can run the dashboard locally using the installation instructions.
+
+The legacy Google Sheets Connected Mode is not supported for this retail schema.
+
+---
 
 ## Limitations
 
-Portfolio/educational demo, not a production finance system.
+This is an educational and portfolio demonstration rather than a production finance system.
 
-Randomized demo orders are not real demand.
+Synthetic orders do not establish actual customer demand.
 
-Inventory is a synthetic snapshot, not a transactional stock ledger.
+Inventory figures represent simulated snapshots rather than a complete transactional inventory ledger.
 
-Model output can invent details; validation only verifies a specific numerical block plus selected keywords.
+AI-generated text may contain unsupported claims.
 
-Use manual review before any business use.
+The validation system checks selected numerical and keyword-based conditions, not every possible factual error.
+
+Error reporting is best effort and cannot guarantee detection of every application failure.
 
 ---
 
 ## Portfolio Project Summary
 
-**Project:** Smart Business Retail Automation, AI Reporting & Diagnostics
+**Project Name:** Smart Business Retail Automation, AI Reporting & Diagnostics
 
-**Focus:** Python Automation, Data Workflows, Business Analytics, Local AI and Intelligent Tool Routing
+**Project Type:** Python Automation and AI-Assisted Business Analytics
 
-**Dataset:** 3,200 synthetic products and 18,000 synthetic orders
+**Dataset:** 3,200 Synthetic Products and 18,000 Synthetic Orders
 
-**Interface:** Interactive Streamlit Dashboard
+**Technologies:** Python, Pandas, Streamlit, Plotly, Ollama, Qwen3
 
-**AI:** Local Ollama Qwen3 Model
+**Main Capabilities:** Data Automation, Retail Analytics, AI Reporting, Hybrid Agent, Data Validation, and Error Diagnostics
 
-**Diagnostics:** Automated Error Reporting and Troubleshooting Assistance
+### CV Project Description
 
-### Suggested CV Description
-
-Built a local Python data workflow with a synthetic 3,200-product / 18,000-order retail dataset, automated KPI analysis, Ollama reporting, approved-tool hybrid agent routing, Streamlit dashboard, and failure diagnostics.
+Developed an end-to-end Python automation portfolio project processing 3,200 synthetic products and 18,000 orders, featuring automated data cleaning, retail KPI analysis, local Ollama AI reporting, hybrid tool-based agent routing, an interactive Streamlit dashboard, and automated error diagnostics.
 
 ---
 
-**Disclaimer:** All retail data and business results in this repository are fictional and provided exclusively for portfolio demonstration and educational purposes.
+**Disclaimer:** All business data and results are fictional and included exclusively for educational and portfolio demonstration purposes.
